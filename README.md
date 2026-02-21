@@ -141,7 +141,7 @@ A comprehensive Academic Performance Management System designed specifically for
 The system uses SQLite with the following main tables:
 - `users` - Authentication and role management
 - `students` - Student records and enrollment
-- `grades` - Academic grades (8-12)
+- `grades` - Academic grades 
 - `classes` - Class sections
 - `subjects` - Subject management
 - `terms` - Academic terms
@@ -297,4 +297,4 @@ For technical support or questions:
 
 ---
 
-**Note**: This system is specifically designed for Zambian secondary schools and follows the Zambian Ministry of Education guidelines for academic assessment and reporting.
+**Note**: This system is specifically designed for Zambian schools and follows the Zambian Ministry of Education guidelines for academic assessment and reporting.
