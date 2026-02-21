@@ -1,6 +1,6 @@
 # Zambian School Management System
 
-A comprehensive Academic Performance Management System designed specifically for Zambian Government Secondary Schools, combining Continuous Assessment Management and Automatic Report Card Generation into one unified module.
+A comprehensive Academic Performance Management System designed specifically for Zambian Schools, combining Continuous Assessment Management and Automatic Report Card Generation into one unified module.
 
 ## Features
 
